@@ -1,0 +1,6 @@
+# Compiled binaries & object files
+*.exe
+*.o
+*.out
+plagiarism_checker
+test_lcs
