@@ -19,7 +19,6 @@ This project is a C-only re-implementation of the original [Plagiarism-Checker](
 - **Two Modes of Operation:**
   - **CLI Mode:** Pass two file paths directly as arguments.
   - **Interactive Menu Mode:** Compare files or inline text snippets interactively.
-- **Unit Test Suite:** Includes automated tests covering identical, case-insensitive, disjoint, empty, and partially overlapping inputs.
 
 ---
 
@@ -32,8 +31,6 @@ plagiarism-checker-c/
 ├── src/
 │   ├── lcs.c             # Tokenizer, DP LCS solver, backtracking, file reader
 │   └── main.c            # CLI & interactive menu interface
-├── tests/
-│   └── test_lcs.c        # Unit test suite
 ├── samples/
 │   ├── test1.txt         # Sample document 1
 │   └── test2.txt         # Sample document 2
@@ -74,21 +71,6 @@ To also display matched words and inline `[word]` highlights:
 
 ```bash
 ./plagiarism_checker
-```
-
----
-
-## Running Unit Tests
-
-```bash
-gcc -Wall -Wextra -Werror -std=c11 -O2 -Iinclude src/lcs.c tests/test_lcs.c -o test_lcs -lm
-./test_lcs
-```
-
-Or with `make`:
-
-```bash
-make test
 ```
 
 ---
